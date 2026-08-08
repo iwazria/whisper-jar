@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whispers in a Jar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&display=swap"rel="stylesheet">
+</head>
+<body>
+    <audio id="backgroundMusic" loop>
+    <source src="song.mp3" type="audio/mpeg">
+    </audio>
+    <div class="intro">
+        <div id="intro">
+        <p class="intro-text">For the days when everything is feeling too much for you...<br>
+        I want to do something to cheer you up.</p>
+        <small>Click anywhere to begin...</small>
+        </div>
+    </div>
+    <div id="siteContent">
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="star3"></div>
+    </div>
+    <header>
+        <h1>Whispers in a Jar</h1>
+        <p>Open a jar whenever the world feels too heavy.</p>
+    </header>
+
+<main>
+    <section class="jar-container">
+        
+        <div class="jar" onclick="openJar('lonely','this')">
+            <img src="jar.png" class="jar-image">
+             <div class="paper"></div>
+            <div class="sparkles">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="tag"> Feeling Lonely </div>
+        </div>
+
+         <div class="jar" onclick="openJar('hug','this')">
+            <img src="jar.png" class="jar-image">
+             <div class="paper"></div>
+             <div class="sparkles">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="tag"> Hug</div>
+        </div>
+
+         <div class="jar" onclick="openJar('sleep','this')">
+            <img src="jar.png" class="jar-image">
+             <div class="paper"></div>
+             <div class="sparkles">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="tag"> Sleep</div>
+        </div>
+
+         <div class="jar" onclick="openJar('roughday','this')">
+            <img src="jar.png" class="jar-image">
+             <div class="paper"></div>
+             <div class="sparkles">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="tag"> Rough Day</div>
+        </div>
+
+         <div class="jar" onclick="openJar('smile','this')">
+            <img src="jar.png" class="jar-image">
+            <div class="paper"></div>
+             <div class="sparkles">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="tag"> Smile</div>
+        </div>
+
+         <div class="jar" onclick="openJar('because','this')">
+            <img src="jar.png" class="jar-image">
+             <div class="paper"></div>
+             <div class="sparkles">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="tag"> Just Because</div>
+        </div>
+    </section>
+    <div id="popup" class="popup hidden" onclick="closeJar()">
+
+    <div class="popup-card" onclick="event.stopPropagation()">
+
+        <span class="close" onclick="closeJar()">×</span>
+
+        <h2 id="popupTitle"></h2>
+
+        <p id="popupMessage"></p>
+
+        <p id="noteCounter"></p>
+
+        <div class="controls">
+            <button onclick="previousNote()">← Previous Note</button>
+            <button onclick="nextNote()">Next Note →</button>
+        </div>
+
+        <p class="fold" onclick="closeJar()">
+            Fold the Letter
+        </p>
+
+    </div>
+<button id="musicButton" onclick="toggleMusic()">♫ Music</button>g
+</div>
+</main>
+    <script src="script.js"></script>
+    <div class="fireflies">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+<footer> Made with lots of Love. mwah </footer>
+</body>
+</html>
